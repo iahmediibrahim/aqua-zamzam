@@ -43,7 +43,7 @@ export default async function Image() {
           alignItems: "center",
           justifyContent: "space-between",
           padding: "60px 70px",
-          background: "linear-gradient(135deg, #063a5e 0%, #0b6aa9 55%, #0ea5c6 100%)",
+          background: "linear-gradient(135deg, #062f3a 0%, #0f5f6a 50%, #1aa39a 100%)",
           color: "white",
           fontFamily: "Cairo",
           position: "relative",

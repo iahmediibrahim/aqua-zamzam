@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --brand: #0b6aa9;
-  --brand-dark: #084d7a;
-  --brand-light: #eaf6fd;
-  --accent: #16a34a;
+  --background: #f7fbfc;
+  --foreground: #102a33;
+  --brand: #0f6f78;
+  --brand-dark: #0a4f57;
+  --brand-light: #e8f7f8;
+  --ink: #083344;
+  --aqua: #3dd6c3;
+  --sand: #f4b860;
 }
 
 @theme inline {
@@ -15,8 +17,14 @@
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
   --color-brand-light: var(--brand-light);
-  --color-accent: var(--accent);
+  --color-ink: var(--ink);
+  --color-aqua: var(--aqua);
+  --color-sand: var(--sand);
   --font-sans: var(--font-cairo);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -26,14 +34,18 @@ body {
 }
 
 ::selection {
-  background: #cfeeff;
-  color: #063a5e;
+  background: #c9f3ef;
+  color: #083344;
 }
 
-.section-heading {
-  @apply text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl;
+.section-label {
+  @apply inline-flex items-center gap-2 rounded-full border border-teal-200 bg-white/80 px-4 py-1.5 text-sm font-bold text-teal-800;
 }
 
-.section-subheading {
-  @apply mt-4 text-lg leading-8 text-slate-600;
+.section-title {
+  @apply mt-4 text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-5xl;
+}
+
+.section-lead {
+  @apply mt-5 max-w-2xl text-lg leading-9 text-slate-600;
 }
