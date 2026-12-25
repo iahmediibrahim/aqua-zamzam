@@ -42,8 +42,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "أكوا زمزم | فلاتر مياه وتركيب وصيانة في مصر",
-    description: site.description,
   },
   robots: {
     index: true,
@@ -57,9 +55,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/icon.svg",
+    icon: ["/icon.svg", "/icon-192.png", "/icon-512.png"],
     shortcut: "/icon.svg",
-    apple: "/icon.svg",
+    apple: "/apple-icon.png",
   },
   other: {
     "geo.region": "EG-GH",
@@ -71,7 +69,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="ar" dir="rtl" className={`${cairo.variable} h-full scroll-smooth`}>
+    <html lang="ar" dir="rtl" data-scroll-behavior="smooth" className={`${cairo.variable} h-full scroll-smooth`}>
       <body className="min-h-full bg-white text-slate-900 antialiased">
         {children}
       </body>

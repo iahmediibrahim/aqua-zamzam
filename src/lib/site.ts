@@ -4,17 +4,23 @@ export const site = {
 	description:
 		'شركة أكوا زمزم لتكنولوجيا معالجة المياه في طنطا، مصر. تركيب فلاتر مياه 3 و5 و7 مراحل، صيانة دورية، تغيير شمعات أصلية، تحليل مياه مجاني، ومحطات تحلية للشركات والمصانع. نوصلك في كل محافظات مصر.',
 	url: 'https://aquazamzam.com',
+	ogImage: {
+		url: '/og-image.png',
+		width: 1200,
+		height: 630,
+		alt: 'أكوا زمزم لتكنولوجيا معالجة المياه - فلاتر مياه وتركيب وصيانة في مصر',
+	},
 	phone: '01022897551',
 	phoneIntl: '+201022897551',
 	whatsapp: 'https://wa.me/201022897551',
 	facebook: 'https://www.facebook.com/share/1EZ2RmHiKQ/',
 	address: {
-		street: 'طريق شوبر   ',
+		street: 'طريق شوبر - آخر شارع الماسورة',
 		city: 'طنطا',
 		region: 'الغربية',
 		country: 'مصر',
 		countryCode: 'EG',
-		full: 'طنطا - طريق شوبر   ',
+		full: 'طنطا - طريق شوبر - آخر شارع الماسورة',
 	},
 	serviceAreas: [
 		'طنطا',
