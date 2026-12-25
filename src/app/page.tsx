@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LocationIcon, PhoneIcon, WhatsAppIcon } from "@/components/icons";
 import { ProductsSection } from "@/components/ProductsSection";
+import { MaintenanceSection } from "@/components/MaintenanceSection";
 import { products } from "@/lib/products";
 import { site } from "@/lib/site";
 
@@ -289,6 +290,7 @@ export default function Home() {
             <a className="transition hover:text-teal-700" href="#about">من نحن</a>
             <a className="transition hover:text-teal-700" href="#services">خدماتنا</a>
             <Link className="transition hover:text-teal-700" href="/products">منتجاتنا</Link>
+            <a className="transition hover:text-teal-700" href="#maintenance">الصيانة</a>
             <a className="transition hover:text-teal-700" href="#why-us">ليه نحن</a>
             <a className="transition hover:text-teal-700" href="#faq">أسئلة شائعة</a>
             <a className="transition hover:text-teal-700" href="#contact">تواصل</a>
@@ -603,6 +605,9 @@ export default function Home() {
 
         {/* Products */}
         <ProductsSection />
+
+        {/* Maintenance proof section */}
+        <MaintenanceSection />
 
         {/* Why us */}
         <section id="why-us" className="scroll-mt-24 bg-[#f2f8f9] py-20 sm:py-24">
